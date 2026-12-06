@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raila Odinga/Stadium Entry Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Event Banner -->
+    <header class="event header">
+        <div class="header-inner">
+            <div class="brand">
+                <div class="logo-badge"></div>
+            <div>
+                <span class="arena-name">RAILA ODINGA STADIUM</span>
+                    <h1>Championship Final - Entry Registration </h1>
+                </div>
+            </div>
+            <div class="event-meta">
+                <div class="meta-pill"></div>
+                <span class="dot live"></span>
+                <span>Gates Open: 16:30 </span>
+            </div>
+            <div class="meta-pill">Jan 5, 2027 . 19:00</div>
+            </div>
+            </header>
+
+            <!-- Main Workspace -->
+             <main class="container">
+            <!-- Left Column: Registration Form -->
+             <section class="card form-section">
+                <div class=""card-header">
+                    <div>
+                        <h2>Attendee Registration</h2>
+                        <p>Complete .</p>your details to generate an official digital rage pass.</p>
+                    </div>
+                    <button type="button" id="demoBtn" class="btn-secondary"> title "fill sample data">
+                        Auto-Fill Demo
+                    </button>
+                </div>
+
+                <form id="registrationForm" novalidate>
+                    <!--Ticket Tier Selection -->
+                    <div class="form-group">
+                        <label class="section-label">1. Select Entry Tier</label>
+                        <div class="tier-grid" id="tierSelector">
+                            <label class="tier-option active">
+                                <input type="radio" name="tier" value=" GENERAL" checked/>>
+                                <span class="tier-title">General</span>
+                                <span class="tier-des">Standard Bowl Access</span>
+                            </label>
+                            <label class="tier-option">
+                                <input type="radio" name="tier" value="VIP"/> 
+                                <span class="tier-title">VIP Lounge</span>
+                                <span class="tier-desc">Hospitality & Fast-Track</span>
+                            </label>
+                            <label class="tier-option">
+                                <input type="radio" name="tier" value="MEDIA"/>
+                                <span class="tier-title">press / Media</span>
+                                <span class="tier-desc">pitchside & press Box</span>
+                            </label>
+                        </div>
+                    </div>
+                    <!-- Personal Details -->
+                     <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Legal Name</label>
+                            <input type="text" id="fullName" placeholder="e.g.Dancan Obaigwa" required />
+                            <small class="error-msg" id="err-idNumber"></small>
+                        </div>
+                     </div>
+
+                     <div class="form-row">
+                        <div class="form-group">
+                            <label for="idNumber">National ID / Passport Number</label>
+                            <input type="text" id="idNumber" placeholder="e.g. A12345678" required />
+                            <small class="error-msg" id="err-idNumber"></small>
+                        </div>  
+                    </div>
+                    <div class=""form-row">
+                        <div class="form-group">
+                            <label for="phoneNumber">Phone Number</label>
+                            <input type="tel" id="phoneNumber" placeholder="e.g. +254 700 000 000" required />
+                            <small class="error-msg" id="err-phoneNumber"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="e.g. dancan.obaigwa@example.com" required />
+                            <small class="error-msg" id="err-email"></small>
+                        </div>
+                        </div>
+
+                        <!-- Gate & Seating Details -->
+                         <div class="form-row three-col">
+                            <div class="form-group">
+                                <label for="gate">Preferred Gate</label>
+                                <select id="gate" required>
+                                    <option value="">Select Gate</option>
+                                    <option value="Gate A">Gate A</option>
+                                    <option value="Gate B">Gate B</option>
+                                    <option value="Gate C">Gate C</option>
+                                    <option value="VIP WEST">VIP west Entrance</option>
+                                </select>
+                                </div>
+                                <div class="form-group" >
+                                    <label for="sectionInput">Section / Block</label>
+                                    <input type="text" id="sectionInput" placeholder="e.g. A12" required />
+                                    <small class="error-msg" id="err-section"></small>
+                                </div>
+                              <div class="form-group">
+                                <label for="seatInput">Seat Number</label>
+                                <input type="text" id="seatInput" placeholder="e.g. 45 " required />
+                                <small class="error-msg" id="err-seat"></small>
+                                </div>
+                                </div>
+
+                                <!-- Emergency & security details -->
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="emergencyContact">Emergency Contact</label>
+                                        <input type="text" id="emergencyContact" placeholder="e.g. John Doe" required />
+                                        <small class="error-msg" id="err-emergencyContact"></small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="bagpolicy">Bag Declaration"></label>
+                                        <select id="bagpolicy">
+                                            <option value="No Bag (fast Lane)">No Bag (fast Lane)</option>
+                                            <option value="Clear Stadium Bag">Clear Stadium Bag (12"*6"*12")</
+                                            <option value="Media Equipment Case">Media Equipment Case (Inspection Req.)</option>
+                                            </select>
+                                            </div>
+
+                                            <div class="checkbox-group">
+                                                <input type="checkbox" id="termsCheckbox" required />
+                                                <label for="termsCheckbox">I agree to the Stadiium Code of Coduct, security screening, and prohibited items policy. <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>.</label>
+                                                </div>
+                                                <small class="error-msg" id="err-termsCheckbox"></small>
+
+                                                <div class="form-actions">
+                                                    <button type="submit" class="btn-primary">Generate Digital Rage Pass</button>
+                                                    <button type="button" id="resetBtn" class="btn-ghost">Clear Form</button>
+                                                    </div>
+                                                </form>
+                                                </section>
+
+                                                <!-- Right Column : Live Digital Pass Preview -->
+                                                 <aside class="pass-column">
+                                                    <div class="pass-status-bar">
+                                                        <span id="passStatusText">LIVE PREVIEW - UNISSUED </span>
+                                                        <span class="pass-id-copy" id="copyIdBtn" title="Click to copy pass ID">ID: <div id="RAO-001"></div></span>
+                                                        </div>
+
+                                                        <!-- The Digital Ticket-->
+                                                         <div class="stadium-pass tier-general" id="digitalpass">
+                                                            <div class="pass-top">
+                                                                <div class="pass-header">
+                                                                    <span class="pass-venue">RAILA ODING .OFFICCIAL ENTRY </span>
+                                                                    <span class="paass-badge" id="passTierbadge">GENERAL</span>
+                                                        </div>
+                                                         <h3 class="pass-match">FC BAYERN VS AJAX FC</h3>
+                                                         <p class="pass-datetime">SAT, JAN 5, 2027 .KICKOFF 19:00</p>
+                                                    </div>
+
+                                                     <div class="pass-body">
+                                                        <div class="pass-holder">
+                                                            <span class="label">PASS HOLDER</span>
+                                                            <strong class="value" id="previewName">GUEST ATENDEE</strong>
+                                                            <span class="sub-value" id="previewId">ID: RAO-001</span>
+                                                        </div>
+
+                                                        <div class="pass-grid">
+                                                            <div class="pass-cell">
+                                                                <span class="label">ENTRY GATE</span>
+                                                                <strong class="value" id="previewGate">GATE A (North)</strong>
+                                                            </div>
+                                                            <div class="pass-cell">
+                                                                <span class="label">SECTION </span> 
+                                                                <strong class="value" id="previewSection">A12</strong>
+                                                            </div>
+                                                            <div class="pass-cell">
+                                                                <span class="label">SEAT</span>
+                                                                <strong class="value" id="previewSeat">45</strong>
+                                                            </div>
+                                                            <div class="pass-cell">
+                                                                <span class="label">LANE</span>
+                                                                <strong class="value" id="previewBag">No Bag</strong>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- perforated Tear Line -->
+                                                     <div class="pass-divider">
+                                                        <div class="notch left"></div>
+                                                        <div class="dashed-line"></div>
+                                                        <div class="notch right"></div>
+                                                     </div>
+
+                                                     <!-- QR Code Footer-->
+                                                        <div class="pass-footer">
+                                                            <canvas id="qrCodeCanvas" width="110" height="110"></canvas>
+                                                            <div class="qr-info">
+                                                                <span class="scan-instruction">SCAN AT TURNSTILE</span>
+                                                                <code id="passSerial">RAO-2027-84920-GEN</code>
+                                                                <p class="security-note">Valid for single entry only. Present match govermet ID upon request.</p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <!-- Export Actions (Unlocked upon submission)-->
+                                                         <div class="export-actions hidden" id="exportActions">
+                                                            <button type="button" id="downloadBtn" class="btn-primary">Download Pass</button>
+                                                            <button type="button" id="printBtn" class="btn-secondary">Print Pass</button>
+                                                            </div>
+                                                 </aside>
+                                                 </main>
+
+                                                 <script src="script.js"></script>
+                                                </body>
+                                                </html>
